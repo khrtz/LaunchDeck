@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LaunchDeck は Windows のゲームとランチャーをまとめて開ける、コンパクトなゲームライブラリです。">
+  <meta name="theme-color" content="#182643">
+  <link rel="icon" href="assets/launchdeck.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://khrtz.github.io/LaunchDeck/">
+  <link rel="stylesheet" href="styles.css">
+  <title>LaunchDeck — Windows ゲームライブラリ</title>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="./" class="brand"><img src="assets/launchdeck.svg" alt="" width="35" height="35">LaunchDeck</a>
+      <nav aria-label="ページメニュー">
+        <a href="#features">機能</a>
+        <a href="#install">インストール</a>
+        <a href="https://github.com/khrtz/LaunchDeck">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap intro">
+        <div class="intro-text">
+          <h1 id="hero-title">遊びたいゲームを、<br>すぐに開く。</h1>
+          <p>Steam のゲームも、デスクトップのショートカットも。いつものライブラリを一つのウィンドウに。</p>
+          <div class="hero-links">
+            <a class="download" href="https://github.com/khrtz/LaunchDeck/releases/latest/download/LaunchDeck-Setup-win-x64.exe">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Windows 版を入手
+            </a>
+            <a href="https://github.com/khrtz/LaunchDeck/releases/latest" class="release">リリースノート</a>
+          </div>
+          <p class="requirements">Windows 10 (22H2) / 11 · x64 · .NET 同梱</p>
+        </div>
+        <figure class="preview">
+          <img src="assets/library.png" alt="LaunchDeck の画面。左にカテゴリ、中央にアイコン付きのゲーム一覧、右に選択したゲームと起動ボタン。" width="860" height="570" fetchpriority="high">
+          <figcaption>サンプルライブラリでの表示</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">ライブラリでできること</h2>
+      <div class="features">
+        <article><h3>名前や起動元で探す</h3><p><kbd>Ctrl</kbd> + <kbd>K</kbd> で検索し、<kbd>Enter</kbd> で起動。お気に入りと最近の起動からも選べます。</p></article>
+        <article><h3>Steam の更新を見る</h3><p>ローカル情報から更新中、一時停止、すぐ遊べる作品を確認。詳細は Steam のダウンロード画面へ。</p></article>
+        <article><h3>撮った一枚を見返す</h3><p>ゲーム別のギャラリーでスクショや録画を確認。Steam のスクショは自動で見つかります。</p></article>
+        <article><h3>今日の一本を選ぶ</h3><p>迷ったら候補を一つ表示。更新待ちのない Steam ゲームを優先します。</p></article>
+      </div>
+    </section>
+    <section class="install" id="install" aria-labelledby="install-title">
+      <div class="section wrap install-inner">
+        <div>
+          <h2 id="install-title">インストール</h2>
+          <p>インストーラーは Windows のユーザーごとにセットアップします。</p>
+          <a href="https://github.com/khrtz/LaunchDeck/releases/latest/download/LaunchDeck-Setup-win-x64.exe" class="download">インストーラーをダウンロード</a>
+        </div>
+        <ol>
+          <li>ダウンロードした <code>LaunchDeck-Setup-win-x64.exe</code> を開きます。</li>
+          <li>スタートメニューから <strong>LaunchDeck</strong> を起動します。</li>
+          <li>「＋ 追加」からゲームやランチャーを登録します。デスクトップに「ゲーム」「ランチャー」フォルダーがあれば自動で読み込みます。</li>
+        </ol>
+        <p class="alternatives">
+          <a href="https://github.com/khrtz/LaunchDeck/releases/latest/download/LaunchDeck-Portable-win-x64.zip">ポータブル版 ZIP</a>
+          <a href="https://github.com/khrtz/LaunchDeck/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="./"><img src="assets/launchdeck.svg" alt="" width="26" height="26">LaunchDeck</a>
+    <a href="https://github.com/khrtz/LaunchDeck/issues">不具合・要望</a>
+  </footer>
+</body>
+</html>
